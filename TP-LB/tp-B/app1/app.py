@@ -1,7 +1,7 @@
 from flask import request, Flask
 import json
 
-app=Flash(__name__)
+app=Flask(__name__)
 @app.route('/')
 def hello_word():
 	return 'serveur1'
