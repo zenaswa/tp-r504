@@ -1,5 +1,5 @@
 #!/bin/bash
-TODAY=$(daite +%Y%m%d)
+TODAY=$(date +"%Y%m%d-%H%M")
 debsecan --suite trixie > debsecan_log_$TODAY
 nb=$(wc -l < debsecan_log_$TODAY)
 nb_hier=$(wc -l < debsecan_log_hier)
